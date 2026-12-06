@@ -29,6 +29,30 @@
 <body>
   <div id="yukleniyor">Tokat Evde Sağlık Hizmetleri</div>
   <script>
+    // Android Chrome: "Ana ekrana ekle" isteği uygulama yüklenmeden gelebilir; saklanır, uygulamadaki düğme kullanır
+    window.evdeKurulum = null;
+    window.addEventListener('beforeinstallprompt', function (e) {
+      window.evdeKurulum = e;
+      window.dispatchEvent(new Event('evde-kurulabilir'));
+    });
+    window.addEventListener('appinstalled', function () {
+      window.evdeKurulum = null;
+      window.dispatchEvent(new Event('evde-kurulabilir'));
+    });
+    window.evdeKurulabilir = function () { return !!window.evdeKurulum; };
+    window.evdeUygulamaModunda = function () {
+      return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    };
+    window.evdeKur = function () {
+      var e = window.evdeKurulum;
+      if (!e) return Promise.resolve('yok');
+      e.prompt();
+      return e.userChoice.then(function (r) {
+        window.evdeKurulum = null;
+        window.dispatchEvent(new Event('evde-kurulabilir'));
+        return r.outcome;
+      });
+    };
     window.addEventListener('flutter-first-frame', function () {
       var y = document.getElementById('yukleniyor');
       if (y) y.remove();
