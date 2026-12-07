@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Yönetici programı · Tokat Evde Sağlık Hizmetleri</title>
+<link rel="icon" href="logo.png">
+<style>
+  :root { --mavi: #165E98; --turkuaz: #17807A; --zemin: #F3F7FA; --metin: #1C2B36; --soluk: #5B6B78; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; color: var(--metin); background: var(--zemin); line-height: 1.5; }
+  header { background: linear-gradient(120deg, var(--mavi), var(--turkuaz)); color: #fff; padding: 28px 20px; }
+  header .ic, main { max-width: 760px; margin: 0 auto; }
+  header .ic { display: flex; align-items: center; gap: 16px; }
+  header img { width: 64px; height: 64px; background: #fff; border-radius: 50%; padding: 4px; }
+  header h1 { margin: 0; font-size: 1.5rem; }
+  header p { margin: 2px 0 0; opacity: .9; }
+  main { padding: 24px 20px 48px; }
+  .kart { background: #fff; border-radius: 12px; padding: 22px; box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 18px; }
+  .indir { display: inline-block; background: var(--mavi); color: #fff; text-decoration: none; font-weight: 600;
+           padding: 12px 22px; border-radius: 8px; font-size: 1.05rem; }
+  .indir:hover { background: #0f4a79; }
+  .bilgi { color: var(--soluk); font-size: .92rem; margin-top: 10px; }
+  code { font-family: Consolas, monospace; font-size: .82rem; word-break: break-all; background: var(--zemin); padding: 2px 5px; border-radius: 4px; }
+  ol { padding-left: 22px; margin: 0; }
+  ol li { margin-bottom: 10px; }
+  h2 { font-size: 1.15rem; margin: 0 0 12px; color: var(--mavi); }
+  .not { border-left: 4px solid var(--turkuaz); padding-left: 12px; color: var(--soluk); font-size: .92rem; }
+</style>
+</head>
+<body>
+<header><div class="ic">
+  <img src="logo.png" alt="Evde Sağlık Hizmetleri logosu">
+  <div><h1>Yönetici programı</h1><p>Tokat Evde Sağlık Hizmetleri · merkez ve ilçe birim yöneticileri için</p></div>
+</div></header>
+<main>
+  <div class="kart">
+    <a class="indir" href="https://tokatevdesaglik.github.io/yonetici/EvdeSaglikYonetici-2.0.0.exe">Windows için indir (sürüm 2.0.0)</a>
+    <p class="bilgi">Yayın tarihi 07.12.2026 · 28.1 MB · Windows 10 ve 11</p>
+    <p class="bilgi">Dosyanın doğruluğu (SHA-256): <code>889b55f2c4565837c261fbb0cb0bee61101e7c00e271e3b942c43cd4fcc3bcf5</code></p>
+  </div>
+  <div class="kart">
+    <h2>Kurulum</h2>
+    <ol>
+      <li><strong>İndirin.</strong> Yukarıdaki düğmeyle kurulum dosyasını indirin.</li>
+      <li><strong>Çalıştırın.</strong> Windows "bilgisayarınızı korudu" uyarısı gösterirse <em>Ek bilgi</em>'ye, sonra
+        <em>Yine de çalıştır</em>'a tıklayın. Kurulum yönetici yetkisi istemez.</li>
+      <li><strong>Kurun.</strong> İleri düğmeleriyle ilerleyin; masaüstüne "Evde Sağlık Yönetici" kısayolu konur.</li>
+      <li><strong>Giriş yapın.</strong> Program tarayıcıda açılır. Size verilen kullanıcı adı ve geçici parolayla girin,
+        ardından en az 10 karakterlik kendi parolanızı belirleyin.</li>
+    </ol>
+  </div>
+  <div class="kart">
+    <p class="not">Hasta bilgileri bu sayfada ya da kurulum dosyasında bulunmaz; şifreli olarak kurumun ortak tablosunda
+      durur ve yalnız yetkili yöneticinin bilgisayarında açılır. Program yeni sürüm çıktığında üst şeritte haber verir.</p>
+  </div>
+</main>
+</body>
+</html>
